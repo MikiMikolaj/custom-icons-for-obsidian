@@ -8,7 +8,7 @@ Live site: https://mikimikolaj.github.io/custom-icons-for-obsidian/
 
 ## Links and version
 
-Your name, profile, Gumroad and repository links are in `src/config.ts`.
+Name, profile, Gumroad and repository links are in `src/config.ts`.
 
 The version number is the `version` field in `package.json`. Raise it whenever you publish an update (1.0.0 → 1.1.0 for new icons, → 1.0.1 for small fixes) and add a line to `CHANGELOG.md`. The footer, the download names and the setup notes all read it from there.
 
