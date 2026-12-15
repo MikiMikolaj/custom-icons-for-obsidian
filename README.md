@@ -47,7 +47,7 @@ pip install pillow
 python3 scripts/build_icons.py path/to/export build
 cp -r build/icons build/previews public/
 cp build/icons.json src/icons.json
-python3 scripts/build_pack.py "Mikołaj Mikołajczak" "https://mikiverse0.gumroad.com/"
+python3 scripts/build_pack.py "Mikołaj Mikołajczak" "https://mikiverse0.gumroad.com/l/Custom-Icons-for-Obsidian"
 ```
 
 ## Licence

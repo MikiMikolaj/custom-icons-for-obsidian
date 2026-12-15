@@ -12,6 +12,12 @@
   --color-card: #ececec;
   --color-foreground: oklch(0.19 0.01 290);
   --color-muted-foreground: oklch(0.4 0.01 290);
+  /* Highlight colour (selected slots, badges, download button, focus rings). */
+  --color-brand: #334d81;
+  --color-brand-secondary: #283d68;
+  --color-brand-light: #5a73a6;
+  --color-brand-lighter: #a9b8d6;
+  --color-brand-ink: #334d81;
 }
 
 html {

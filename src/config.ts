@@ -4,8 +4,8 @@ export const config = {
   authorName: "Mikołaj Mikołajczak",
   /** Where your name links to. */
   authorUrl: "https://x.com/Mik_Mikolajczak",
-  /** Your Gumroad page. Swap in the product link once the full pack is listed. Also used for tips. */
-  gumroadUrl: "https://mikiverse0.gumroad.com/",
+  /** The full pack on Gumroad ($0+). Also used for tips. */
+  gumroadUrl: "https://mikiverse0.gumroad.com/l/Custom-Icons-for-Obsidian",
   /** This repository on GitHub. */
   repoUrl: "https://github.com/MikiMikolaj/custom-icons-for-obsidian",
 };

@@ -2,6 +2,11 @@
 
 Raise the `version` in `package.json` with every update. The page footer, the download names and the setup notes pick it up from there.
 
+## 1.0.3 (2026-12-15)
+
+- Highlight colour is now #334D81 instead of violet
+- Gumroad links (full pack and tips) point to the product page
+
 ## 1.0.2 (2026-12-15)
 
 - Less space under the platform picker
