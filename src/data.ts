@@ -8,8 +8,8 @@ export type Family = "color" | "black" | "nebula" | "white";
 export const FAMILIES: { id: Family; label: string; blurb: string }[] = [
   { id: "color", label: "Color", blurb: "Seven paired colourways, each with a closed and a running look" },
   { id: "black", label: "Black", blurb: "Eight crystals on a black plate" },
-  { id: "nebula", label: "Nebula", blurb: "Deep and light violet, in pairs" },
   { id: "white", label: "White", blurb: "Eight crystals on a white plate" },
+  { id: "nebula", label: "Nebula", blurb: "Deep and light violet, in pairs" },
 ];
 
 export const ICON_IDS: string[] = manifest.ids;

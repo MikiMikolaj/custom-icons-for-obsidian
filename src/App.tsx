@@ -1,8 +1,8 @@
-import { Download, Heart, Moon, Play, Shuffle, Square, Sun } from "lucide-react";
+import { Download, Heart, Play, Shuffle, Square } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useMemo, useRef, useState } from "react";
 import IconGrid from "@/components/IconGrid";
-import Stage, { type Wallpaper } from "@/components/Stage";
+import Stage from "@/components/Stage";
 import { VERSION, config } from "@/config";
 import {
   type Corners,
@@ -32,7 +32,6 @@ export default function App() {
   const [platform, setPlatform] = useState<Platform>(detectPlatform);
   const [corners, setCorners] = useState<Corners>("rounded");
   const [filter, setFilter] = useState<Family | "all">("all");
-  const [wallpaper, setWallpaper] = useState<Wallpaper>("light");
   const [closed, setClosed] = useState("nebula-1-idle");
   const [running, setRunning] = useState("nebula-1-running");
   const [activeSlot, setActiveSlot] = useState<Slot>("closed");
@@ -101,7 +100,7 @@ export default function App() {
     <div className="mx-auto max-w-[1180px] px-5 pb-16 sm:px-8">
       <header className="flex items-center justify-end py-5 text-sm sm:justify-between">
         <a className="hidden font-semibold text-foreground sm:inline" href="./">
-          Custom Icons for Obsidian
+          Custom Icons for Obsidian - download tool
         </a>
         <nav className="flex items-center gap-1">
           <SmoothButton asChild size="sm" variant="ghost">
@@ -123,8 +122,8 @@ export default function App() {
           34 icons in four styles, designed in the style of macOS app icons and adapted for Windows and Linux. Free to
           download. On a Mac you can pick two: one for when Obsidian is closed, and one for while it's running.
         </p>
-        <div className="mt-7 flex flex-wrap items-center gap-x-4 gap-y-3">
-          <span className="text-[15px] text-foreground">Icons for</span>
+        <div className="mt-11 flex flex-wrap items-center gap-x-4 gap-y-3">
+          <span className="text-[15px] text-foreground">Select platform</span>
           <ToggleGroupRoot
             aria-label="Your system"
             onValueChange={(v) => {
@@ -167,24 +166,12 @@ export default function App() {
             onOpenChange={setIsOpen}
             platform={platform}
             running={running}
-            wallpaper={wallpaper}
+            wallpaper="light"
           />
           <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
             <SmoothButton onClick={() => launchRef.current?.()} prefix={isOpen ? <Square /> : <Play />} size="sm" variant="outline">
               {isOpen ? "Quit Obsidian" : "Open Obsidian"}
             </SmoothButton>
-            <ToggleGroupRoot
-              aria-label="Wallpaper"
-              onValueChange={(v) => v[0] && setWallpaper(v[0] as Wallpaper)}
-              value={[wallpaper]}
-            >
-              <ToggleGroupItem aria-label="Light wallpaper" value="light">
-                <Sun className="size-4" />
-              </ToggleGroupItem>
-              <ToggleGroupItem aria-label="Dark wallpaper" value="dark">
-                <Moon className="size-4" />
-              </ToggleGroupItem>
-            </ToggleGroupRoot>
           </div>
 
           <div className="mt-8 rounded-[20px] bg-card p-5 ring-1 ring-foreground/[0.08] sm:p-6">
