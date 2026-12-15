@@ -44,22 +44,6 @@ html {
   font-size: 15px;
 }
 
-/* Stage wallpapers: soft mineral light, and a deep volcanic night. */
-.wallpaper-light {
-  background:
-    radial-gradient(60% 70% at 18% 20%, oklch(0.86 0.07 300) 0%, transparent 70%),
-    radial-gradient(55% 60% at 85% 30%, oklch(0.88 0.06 200) 0%, transparent 70%),
-    radial-gradient(70% 60% at 60% 100%, oklch(0.9 0.05 70) 0%, transparent 70%),
-    oklch(0.9 0.02 260);
-}
-.wallpaper-dark {
-  background:
-    radial-gradient(60% 70% at 20% 25%, oklch(0.36 0.12 295) 0%, transparent 70%),
-    radial-gradient(55% 60% at 85% 35%, oklch(0.33 0.07 210) 0%, transparent 70%),
-    radial-gradient(70% 60% at 55% 105%, oklch(0.3 0.08 330) 0%, transparent 70%),
-    oklch(0.17 0.03 280);
-}
-
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; }
 }

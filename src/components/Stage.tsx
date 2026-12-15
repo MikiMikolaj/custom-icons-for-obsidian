@@ -7,6 +7,13 @@ import { type Corners, type Platform, assetFolder, previewSrc } from "@/data";
 
 export type Wallpaper = "light" | "dark";
 
+/** One flat colour per system, so the icons are the only thing that stands out. */
+const WALLPAPER: Record<Platform, string> = {
+  macos: "#4D80B4",
+  windows: "#334D81",
+  linux: "#D06B4C",
+};
+
 interface StageProps {
   platform: Platform;
   corners: Corners;
@@ -29,10 +36,10 @@ const GENERIC_APPS = [
 ];
 
 /** A neutral stand-in app, padded like the real icon set so sizes line up. */
-const AppTile = ({ Glyph, tint, inset }: { Glyph: typeof Folder; tint: string; inset: number }) => (
+const AppTile = ({ Glyph, inset }: { Glyph: typeof Folder; tint?: string; inset: number }) => (
   <span className="flex size-full items-center justify-center">
     <span
-      className={cn("flex items-center justify-center rounded-[23%] bg-gradient-to-b text-white shadow-sm", tint)}
+      className="flex items-center justify-center rounded-[23%] bg-white text-[#1e1b26] opacity-45"
       style={{ width: `${inset * 100}%`, height: `${inset * 100}%` }}
     >
       <Glyph className="size-[48%]" strokeWidth={1.75} />
@@ -255,10 +262,9 @@ export default function Stage({ platform, corners, closed, running, isOpen, wall
 
   return (
     <div
-      className={cn(
-        "wallpaper relative isolate aspect-[4/3] w-full overflow-hidden rounded-[18px] ring-1 ring-foreground/10 sm:aspect-[16/10]",
-        wallpaper === "dark" ? "wallpaper-dark dark" : "wallpaper-light"
-      )}
+      className="relative isolate aspect-[4/3] w-full overflow-hidden rounded-[18px] ring-1 ring-foreground/10 sm:aspect-[16/10]"
+      data-wallpaper={wallpaper}
+      style={{ background: WALLPAPER[platform] }}
       ref={rootRef}
     >
       {body}

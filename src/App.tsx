@@ -116,7 +116,7 @@ export default function App() {
         </nav>
       </header>
 
-      <section className="pt-4 pb-9 sm:pt-8">
+      <section className="pt-4 pb-5 sm:pt-8">
         <h1 className="display max-w-[16ch] text-foreground">Custom Icons for Obsidian</h1>
         <p className="mt-5 max-w-[58ch] text-[17px] text-muted-foreground leading-relaxed">
           34 icons in four styles, designed in the style of macOS app icons and adapted for Windows and Linux. Free to

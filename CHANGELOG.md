@@ -2,6 +2,13 @@
 
 Raise the `version` in `package.json` with every update. The page footer, the download names and the setup notes pick it up from there.
 
+## 1.0.2 (2026-12-15)
+
+- Less space under the platform picker
+- Preview: sample apps are now plain, dimmed black-and-white tiles so the Obsidian icon stands out
+- Preview: flat wallpapers, #4D80B4 for macOS, #334D81 for Windows, #D06B4C for Linux
+- Build workflow uses newer GitHub actions (removes the Node.js 20 warning)
+
 ## 1.0.1 (2026-12-15)
 
 - White icons now come before Nebula
