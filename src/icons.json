@@ -1,0 +1,82 @@
+{
+ "ids": [
+  "black-1",
+  "black-2",
+  "black-3",
+  "black-4",
+  "black-5",
+  "black-6",
+  "black-7",
+  "black-8",
+  "color-1-idle",
+  "color-1-running",
+  "color-2-idle",
+  "color-2-running",
+  "color-3-idle",
+  "color-3-running",
+  "color-4-idle",
+  "color-4-running",
+  "color-5-idle",
+  "color-5-running",
+  "color-6-idle",
+  "color-6-running",
+  "color-7-idle",
+  "color-7-running",
+  "nebula-1-idle",
+  "nebula-1-running",
+  "nebula-2-idle",
+  "nebula-2-running",
+  "white-1",
+  "white-2",
+  "white-3",
+  "white-4",
+  "white-5",
+  "white-6",
+  "white-7",
+  "white-8"
+ ],
+ "families": {
+  "black": [
+   "black-1",
+   "black-2",
+   "black-3",
+   "black-4",
+   "black-5",
+   "black-6",
+   "black-7",
+   "black-8"
+  ],
+  "color": [
+   "color-1-idle",
+   "color-1-running",
+   "color-2-idle",
+   "color-2-running",
+   "color-3-idle",
+   "color-3-running",
+   "color-4-idle",
+   "color-4-running",
+   "color-5-idle",
+   "color-5-running",
+   "color-6-idle",
+   "color-6-running",
+   "color-7-idle",
+   "color-7-running"
+  ],
+  "nebula": [
+   "nebula-1-idle",
+   "nebula-1-running",
+   "nebula-2-idle",
+   "nebula-2-running"
+  ],
+  "white": [
+   "white-1",
+   "white-2",
+   "white-3",
+   "white-4",
+   "white-5",
+   "white-6",
+   "white-7",
+   "white-8"
+  ]
+ }
+}
